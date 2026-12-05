@@ -1,6 +1,6 @@
-# Family Strength
+# Andrea Training Program
 
-Family Strength is a standalone workout and nutrition app built from the supplied Gym Plan V8.7 ZIP. The starting program uses three nonconsecutive full-body days and mostly familiar gym machines. Most exercises call for two sets of 8–12 reps. Balance holds are 15–30 seconds per side near sturdy support. The roughly 40-minute session estimate excludes optional 20-minute cardio. Nutrition targets start blank.
+Andrea Training Program is a standalone workout and nutrition app built from the supplied Gym Plan V8.7 ZIP. The starting program uses three nonconsecutive full-body days and mostly familiar gym machines. Most exercises call for two sets of 8–12 reps. Balance holds are 15–30 seconds per side near sturdy support. The roughly 40-minute session estimate excludes optional 20-minute cardio. Nutrition targets start blank.
 
 ## Install
 
@@ -10,4 +10,4 @@ The installation uses its own manifest scope, local storage, and cache. The app 
 
 ## Back up
 
-Use Program → Backup & Restore to export both workout and nutrition data. Keep the JSON file. Family Strength accepts backups exported by Family Strength.
+Use Program → Backup & Restore to export both workout and nutrition data. Keep the JSON file. Andrea Training Program accepts backups exported by Andrea Training Program.
